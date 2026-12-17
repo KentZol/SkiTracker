@@ -1,0 +1,8 @@
+numpy==2.3.5
+av==17.1.0
+opencv-python==4.13.0.92
+ultralytics==8.3.228
+lap==0.5.14
+pillow>=11.2,<14
+torch==2.8.0
+torchvision==0.23.0
